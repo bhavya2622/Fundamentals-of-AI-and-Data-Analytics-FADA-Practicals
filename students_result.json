@@ -1,0 +1,67 @@
+[
+    {
+        "student_id": 1,
+        "name": "Bhavya",
+        "python": 90,
+        "maths": 85,
+        "science": 95,
+        "total": 270,
+        "grade": "A",
+        "additional_info": {
+            "email": "Sincere@april.biz",
+            "city": "Gwenborough"
+        }
+    },
+    {
+        "student_id": 2,
+        "name": "Rahul",
+        "python": 75,
+        "maths": 80,
+        "science": 70,
+        "total": 225,
+        "grade": "C",
+        "additional_info": {
+            "email": "Shanna@melissa.tv",
+            "city": "Wisokyburgh"
+        }
+    },
+    {
+        "student_id": 3,
+        "name": "Priya",
+        "python": 88,
+        "maths": 92,
+        "science": 85,
+        "total": 265,
+        "grade": "B",
+        "additional_info": {
+            "email": "Nathan@yesenia.net",
+            "city": "McKenziehaven"
+        }
+    },
+    {
+        "student_id": 4,
+        "name": "Arjun",
+        "python": 60,
+        "maths": 65,
+        "science": 55,
+        "total": 180,
+        "grade": "D",
+        "additional_info": {
+            "email": "Julianne.OConner@kory.org",
+            "city": "South Elvis"
+        }
+    },
+    {
+        "student_id": 5,
+        "name": "Sneha",
+        "python": 95,
+        "maths": 90,
+        "science": 98,
+        "total": 283,
+        "grade": "A",
+        "additional_info": {
+            "email": "Lucio_Hettinger@annie.ca",
+            "city": "Roscoeview"
+        }
+    }
+]
